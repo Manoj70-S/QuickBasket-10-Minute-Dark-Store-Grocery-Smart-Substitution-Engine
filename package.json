@@ -1,0 +1,26 @@
+{
+  "name": "quickbasket",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QuickBasket — 10-Minute Dark-Store Grocery & Smart Substitution Engine (Agile + Software Testing)",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File ./start-quickbasket.ps1",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "typecheck": "npm --workspace=backend run typecheck && npm --workspace=frontend run typecheck",
+    "lint": "npm --workspace=backend run typecheck && npm --workspace=frontend run typecheck",
+    "test": "npm --workspace=backend run test && npm --workspace=frontend run test",
+    "test:coverage": "npm --workspace=backend run test:coverage && npm --workspace=frontend run test:coverage",
+    "test:selenium": "npm --prefix selenium-tests run test",
+    "test:selenium:headless": "npm --prefix selenium-tests run test:headless",
+    "seed": "npm --workspace=backend run seed"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

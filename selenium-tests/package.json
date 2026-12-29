@@ -1,0 +1,14 @@
+{
+  "name": "quickbasket-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Data-driven Selenium WebDriver automation framework for QuickBasket (Open-Ended Program 1)",
+  "scripts": {
+    "test": "node src/run.mjs",
+    "test:headless": "node src/run.mjs --headless"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  }
+}

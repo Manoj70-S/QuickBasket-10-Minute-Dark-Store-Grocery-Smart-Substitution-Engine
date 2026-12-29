@@ -1,0 +1,14 @@
+{
+  "baseUrl": "http://localhost:5173",
+  "apiHealthUrl": "http://localhost:4000/api/health",
+  "browser": "chrome",
+  "headless": false,
+  "windowWidth": 1366,
+  "windowHeight": 900,
+  "explicitTimeoutMs": 10000,
+  "reportDir": "reports",
+  "htmlReportFile": "selenium-report.html",
+  "jsonReportFile": "selenium-report.json",
+  "csvReportFile": "selenium-report.csv",
+  "screenshotDir": "reports/screenshots"
+}

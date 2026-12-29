@@ -1,0 +1,5 @@
+testId,scenario,email,password,expectedStatus,expectedText
+SEL-TC01,Invalid login rejected with error banner,wrong@quickbasket.local,WrongPass@99,ERROR,Invalid email or password
+SEL-TC02,Valid Shopper login and catalog load,shopper@quickbasket.local,Shopper@123,OK,SHOPPER
+SEL-TC03,Valid Picker login and fulfillment queue load,picker@quickbasket.local,Picker@123,OK,PICKER
+SEL-TC04,Valid Admin login and metrics dashboard load,admin@quickbasket.local,Admin@123,OK,ADMIN

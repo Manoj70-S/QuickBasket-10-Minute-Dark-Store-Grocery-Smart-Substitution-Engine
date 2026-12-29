@@ -1,0 +1,55 @@
+{
+  "auth": {
+    "emailInput": "#email",
+    "passwordInput": "#password",
+    "fullNameInput": "#fullName",
+    "submitButton": "form button[type='submit']",
+    "errorAlert": ".auth-card .alert-error",
+    "rolePill": "header .role-pill",
+    "signOutButton": "header button"
+  },
+  "nav": {
+    "catalogTabText": "Catalog",
+    "ordersTabText": "My Orders",
+    "pickerTabText": "Picker Queue",
+    "adminTabText": "Admin Dashboard"
+  },
+  "catalog": {
+    "searchInput": "input[aria-label='Search groceries']",
+    "productCard": "section[aria-label='Dark-store product catalog'] article.product-card",
+    "addButtonText": "Add"
+  },
+  "cart": {
+    "panel": "aside[aria-label='Shopping cart']",
+    "couponInput": "input[aria-label='Coupon code']",
+    "couponApplyBtn": "aside[aria-label='Shopping cart'] form button[type='submit']",
+    "couponError": "aside[aria-label='Shopping cart'] .alert-error",
+    "clearButtonText": "Clear",
+    "placeOrderPrefix": "Place Order"
+  },
+  "orders": {
+    "listPanel": "section[aria-label='Order list']",
+    "orderCard": "section[aria-label='Order list'] button.product-card",
+    "detailPanel": "aside[aria-label='Order detail']",
+    "lineItem": "aside[aria-label='Order detail'] .cart-item",
+    "cancelOneText": "Cancel 1",
+    "acceptSubText": "Accept Substitute",
+    "rejectSubText": "Reject & Refund"
+  },
+  "picker": {
+    "queuePanel": "section[aria-label='Dark-store picker fulfillment queue']",
+    "orderCard": "section[aria-label='Dark-store picker fulfillment queue'] article.product-card",
+    "itemCard": ".meter-card",
+    "claimText": "Claim & Start Picking",
+    "markPickedText": "Mark Picked",
+    "proposeOosText": "Out of Stock",
+    "packText": "Pack Order",
+    "dispatchText": "Dispatch",
+    "deliverText": "Mark Delivered"
+  },
+  "admin": {
+    "metricsPanel": "section[aria-label='Store metrics overview']",
+    "inventoryPanel": "section[aria-label='Inventory management']",
+    "couponsPanel": "section[aria-label='Coupon management']"
+  }
+}
